@@ -1,0 +1,19 @@
+agentscope-extensions/agentscope-extensions-nacos/agentscope-extensions-nacos-skill/src/test/java/io/agentscope/core/nacos/skill/NacosSkillRepositoryTest.java
+  s_bfefbadfd36a47::t_535a20a55e6ca2 44,423,428-434,437-439
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9cafe5f0c5cc370ae0e06fddd3854adb9f838be4",
+  "prompts": {},
+  "sessions": {
+    "s_bfefbadfd36a47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2356f-9ec3-7be3-85c1-8549fb3c1bb5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jack777 <75595896+arthsa@users.noreply.github.com>"
+    }
+  }
+}
