@@ -1,0 +1,31 @@
+agentscope-extensions/agentscope-extensions-rag/agentscope-extensions-rag-simple/src/test/java/io/agentscope/core/rag/reader/TextReaderTest.java
+  s_bfefbadfd36a47::t_82a792b7a9e16d 132-145
+  s_bfefbadfd36a47::t_24e37da3ca60bb 131
+agentscope-extensions/agentscope-extensions-rag/agentscope-extensions-rag-simple/src/main/java/io/agentscope/core/rag/reader/TextChunker.java
+  s_bfefbadfd36a47::t_43ce0d5c729c98 40-42,89,97,106-115,144-146
+docs/dev/zh/integration/rag/simple.md
+  s_bfefbadfd36a47::t_b5888f1ceecb92 70-71
+agentscope-extensions/agentscope-extensions-rag/agentscope-extensions-rag-simple/src/test/java/io/agentscope/core/rag/reader/TextChunkerTest.java
+  s_bfefbadfd36a47::t_d45f069414fc43 26-28,37-39,41-68,70-92,94
+  s_bfefbadfd36a47::t_43ce0d5c729c98 40,69
+  s_bfefbadfd36a47::t_b52f533fed227f 93
+  s_bfefbadfd36a47::t_909bf68baf9280 95
+docs/dev/en/integration/rag/simple.md
+  s_bfefbadfd36a47::t_b5888f1ceecb92 70-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1c017af15f02393921147b9457a0b510edcc521d",
+  "prompts": {},
+  "sessions": {
+    "s_bfefbadfd36a47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2356f-9ec3-7be3-85c1-8549fb3c1bb5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "jack777 <75595896+arthsa@users.noreply.github.com>"
+    }
+  }
+}
