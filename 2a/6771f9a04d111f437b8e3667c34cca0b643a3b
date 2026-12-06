@@ -1,0 +1,51 @@
+docs/dev/en/docs/harness/skill.md
+  s_bfefbadfd36a47::t_40aafac3a1b439 131
+  s_bfefbadfd36a47::t_ddfcc0192728de 132
+docs/dev/zh/docs/harness/skill.md
+  s_bfefbadfd36a47::t_40aafac3a1b439 129
+  s_bfefbadfd36a47::t_ddfcc0192728de 130
+agentscope-core/src/test/java/io/agentscope/core/skill/SkillBoxClasspathResourcesTest.java
+  s_bfefbadfd36a47::t_80315b184a6335 1-42,45-55,57-76,78-93,121-131,137-152
+  s_bfefbadfd36a47::t_2740dd6ab6ed52 156-157
+  s_bfefbadfd36a47::t_ce972b04e2b757 56,94-120
+  s_bfefbadfd36a47::t_40aafac3a1b439 43-44,77,132-136
+  s_bfefbadfd36a47::t_3aaf98cd12ed9c 153-155
+agentscope-core/src/test/java/io/agentscope/core/skill/AgentSkillPromptProviderTest.java
+  s_43afe81d00bf0b::t_58f32034fb62c2 321,345-347
+  s_bfefbadfd36a47::t_ddfcc0192728de 322,340,342-344
+agentscope-core/src/main/java/io/agentscope/core/skill/SkillBox.java
+  s_bfefbadfd36a47::t_ddfcc0192728de 670,765-766,792
+  s_bfefbadfd36a47::t_40aafac3a1b439 764
+agentscope-core/src/main/java/io/agentscope/core/skill/AgentSkillPromptProvider.java
+  s_bfefbadfd36a47::t_ddfcc0192728de 22,220,233-234,245,264,270,336,338,345-349
+  s_43afe81d00bf0b::t_277db1ad85a095 350-354
+agentscope-core/src/main/java/io/agentscope/core/skill/SkillResourcePaths.java
+  s_bfefbadfd36a47::t_ce972b04e2b757 45-49
+  s_bfefbadfd36a47::t_40aafac3a1b439 21-22,24,36,38-44,50-52
+  s_bfefbadfd36a47::t_ddfcc0192728de 1-20,23,25-35,37,53-54
+  s_bfefbadfd36a47::t_f39e59624e9fc1 55-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2a6771f9a04d111f437b8e3667c34cca0b643a3b",
+  "prompts": {},
+  "sessions": {
+    "s_43afe81d00bf0b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9e99397c-c5af-4cbf-9cff-ba0f572c4e94",
+        "model": "grok-4.7"
+      },
+      "human_author": "lizhang1 <lizhang1@lenovo.com>"
+    },
+    "s_bfefbadfd36a47": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2356f-9ec3-7be3-85c1-8549fb3c1bb5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "lizhang1 <lizhang1@lenovo.com>"
+    }
+  }
+}
