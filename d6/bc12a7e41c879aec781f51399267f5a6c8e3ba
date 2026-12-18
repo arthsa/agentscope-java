@@ -1,0 +1,30 @@
+agentscope-harness/src/test/java/io/agentscope/harness/agent/context/ContextPipelineV2Test.java
+  s_e6c3ff56a7f8cd::t_fb47eda4383a71 797-799
+  s_e6c3ff56a7f8cd::t_7e8dd2a0aa5762 352,699-700,770-771,776-796,800-817
+  s_e6c3ff56a7f8cd::t_18c1cac4b50b3a 818-819
+agentscope-harness/src/test/java/io/agentscope/harness/agent/context/HarnessContextBuilderTest.java
+  s_e6c3ff56a7f8cd::t_d3f9b5b8deffc8 660-662,782-784,786-794,796-799,1388-1389,1392,1403,1475-1476
+docs/dev/en/docs/harness/workspace.md
+  s_e6c3ff56a7f8cd::t_7e8dd2a0aa5762 181-182
+agentscope-harness/src/main/java/io/agentscope/harness/agent/context/HarnessContextBuilder.java
+  s_e6c3ff56a7f8cd::t_fb47eda4383a71 562,639,643-645,657,664,668-673
+  s_e6c3ff56a7f8cd::t_d3f9b5b8deffc8 563-565,572,665-667,686,688,693
+docs/dev/zh/docs/harness/workspace.md
+  s_e6c3ff56a7f8cd::t_7e8dd2a0aa5762 175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d6bc12a7e41c879aec781f51399267f5a6c8e3ba",
+  "prompts": {},
+  "sessions": {
+    "s_e6c3ff56a7f8cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2737c-c895-7d51-b2e2-a859d16871ee",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jack777 <75595896+arthsa@users.noreply.github.com>"
+    }
+  }
+}
