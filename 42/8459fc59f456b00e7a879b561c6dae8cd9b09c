@@ -1,0 +1,19 @@
+agentscope-harness/src/test/java/io/agentscope/harness/agent/HarnessAgentTest.java
+  s_e6c3ff56a7f8cd::t_cf8cb07c64f50b 945-949,965-969,971,983,985,988-992
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "428459fc59f456b00e7a879b561c6dae8cd9b09c",
+  "prompts": {},
+  "sessions": {
+    "s_e6c3ff56a7f8cd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2737c-c895-7d51-b2e2-a859d16871ee",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "jack777 <75595896+arthsa@users.noreply.github.com>"
+    }
+  }
+}
